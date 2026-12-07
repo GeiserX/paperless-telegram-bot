@@ -142,6 +142,10 @@ Get the three values first: the bot token from [@BotFather](https://t.me/BotFath
 - What changed between releases: the [releases on GitHub](https://github.com/GeiserX/paperless-telegram-bot/releases). What is planned: the [roadmap](https://github.com/GeiserX/paperless-telegram-bot/blob/main/docs/ROADMAP.md).
 - Sending a fix: [Development](development.md). The other Telegram bots and tools from the same author: [Related projects](related.md).
 
+## Support this project
+
+See [Support this project](support.md) for hosting offers and ways to fund development.
+
 ## License
 
 paperless-telegram-bot is released under the [GPL-3.0-or-later](https://github.com/GeiserX/paperless-telegram-bot/blob/main/LICENSE) license. It is built on [python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot).
