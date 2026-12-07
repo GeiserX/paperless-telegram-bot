@@ -58,18 +58,16 @@ Everything below is on the site, https://geiserx.github.io/paperless-telegram-bo
 - [Related projects](https://geiserx.github.io/paperless-telegram-bot/related/): the other Telegram bots and tools
 - [Roadmap](https://github.com/GeiserX/paperless-telegram-bot/blob/main/docs/ROADMAP.md)
 
-## Support this project
+## Useful tools & discounts
 
-Some links below are referral links — using them supports this project at no extra cost to you.
+If you are hosting Paperless-ngx and its archive, these pair well with the bot:
 
-- [pCloud](https://partner.pcloud.com/r/159820): encrypted cloud storage, for an off-site backup of your Paperless-ngx archive.
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan (new customers), for a Linux VPS to run Paperless-ngx and this bot with Docker.
+- **[pCloud](https://partner.pcloud.com/r/159820)** — encrypted cloud storage, for an off-site backup of your Paperless-ngx archive.
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run Paperless-ngx and this bot with Docker; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
+- More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
 
-Every GeiserX discount and way to help is on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
-
-[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware. Its sign-up links are referral links that also support these projects.
-
-A star on GitHub helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+<sub>Some links above may be affiliate links — if you use them, the author may earn a small commission at no extra cost to you, which helps keep this project maintained. Direct support: [GitHub Sponsors](https://github.com/sponsors/geiserx) · [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).</sub>
 
 ## License
 

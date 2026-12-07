@@ -142,9 +142,9 @@ Get the three values first: the bot token from [@BotFather](https://t.me/BotFath
 - What changed between releases: the [releases on GitHub](https://github.com/GeiserX/paperless-telegram-bot/releases). What is planned: the [roadmap](https://github.com/GeiserX/paperless-telegram-bot/blob/main/docs/ROADMAP.md).
 - Sending a fix: [Development](development.md). The other Telegram bots and tools from the same author: [Related projects](related.md).
 
-## Support this project
+## Useful tools & discounts
 
-See [Support this project](support.md) for hosting offers and ways to fund development.
+Looking for encrypted off-site backup for your Paperless-ngx archive, or a VPS (up to 20% off) to run it with this bot? See [Tools & Discounts](tools.md).
 
 ## License
 
