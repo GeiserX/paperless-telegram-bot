@@ -144,7 +144,7 @@ Get the three values first: the bot token from [@BotFather](https://t.me/BotFath
 
 ## Useful tools & discounts
 
-Looking for encrypted off-site backup for your Paperless-ngx archive, or a VPS (up to 20% off) to run it with this bot? See [Tools & Discounts](tools.md).
+Looking for encrypted off-site backup for your Paperless-ngx archive, or a VPS (up to 20% off the first 12+ month plan for new customers) to run it with this bot? See [Tools & Discounts](tools.md).
 
 ## License
 

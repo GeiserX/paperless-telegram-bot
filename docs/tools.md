@@ -5,7 +5,7 @@ Tools and discounts that pair well with paperless-telegram-bot, for hosting Pape
 ## Recommended tools
 
 - **[pCloud](https://partner.pcloud.com/r/159820)** — encrypted cloud storage, for an off-site backup of your Paperless-ngx archive.
-- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run Paperless-ngx and this bot with Docker; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run Paperless-ngx and this bot with Docker; **up to 20% off** your first 12+ month plan (new customers, code `ZETQINFOOMAB`).
 
 ## Companion projects
 

@@ -63,7 +63,7 @@ Everything below is on the site, https://geiserx.github.io/paperless-telegram-bo
 If you are hosting Paperless-ngx and its archive, these pair well with the bot:
 
 - **[pCloud](https://partner.pcloud.com/r/159820)** — encrypted cloud storage, for an off-site backup of your Paperless-ngx archive.
-- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run Paperless-ngx and this bot with Docker; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run Paperless-ngx and this bot with Docker; **up to 20% off** your first 12+ month plan (new customers, code `ZETQINFOOMAB`).
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
 - More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
 
