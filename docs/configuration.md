@@ -1,3 +1,8 @@
+---
+title: "Environment variables, defaults, and security settings"
+description: "Reference for environment variables, allowlist and open-access rules, upload timeout, inbox tag detection, health port, and Paperless API token permissions."
+---
+
 # Configuration
 
 All configuration is done through environment variables. Copy `.env.example` to `.env` for local development.

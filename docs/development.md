@@ -1,3 +1,8 @@
+---
+title: "Set up local development, ruff linting, and pytest"
+description: "Install dev dependencies, run ruff lint and format checks, execute pytest with coverage, and follow branch, Conventional Commits, and SemVer rules."
+---
+
 # Development
 
 ```bash

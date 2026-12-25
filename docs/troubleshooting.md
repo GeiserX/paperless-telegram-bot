@@ -1,3 +1,8 @@
+---
+title: "Fix startup, auth, timeout, health check, and owner errors"
+description: "Resolve missing env vars, empty allowlist exits, unauthorized user replies, upload timeouts, HTTP 503 health checks, and Set Owner permission errors."
+---
+
 # Troubleshooting
 
 ## The container stops right after it starts
