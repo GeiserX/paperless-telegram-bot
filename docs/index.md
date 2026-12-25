@@ -1,4 +1,6 @@
 ---
+title: "Paperless-ngx Telegram bot: upload, tag, and search docs"
+description: "Self-hosted Telegram bot for Paperless-ngx. Upload photos or files, set tags, correspondent, type, and owner, search full text, and clear your inbox."
 hide:
   - navigation
 ---

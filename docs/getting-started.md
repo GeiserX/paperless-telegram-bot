@@ -1,3 +1,8 @@
+---
+title: "Install and run with Docker, Compose, PyPI, or source"
+description: "Get a BotFather token, Paperless API token, and Telegram user ID, then start the bot on Docker (amd64/arm64) or Python 3.11+ and verify the health check."
+---
+
 # Getting started
 
 ## Before you start

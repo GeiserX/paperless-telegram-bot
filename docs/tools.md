@@ -1,3 +1,8 @@
+---
+title: "Cloud backup, VPS hosting, and discounts for Paperless-ngx"
+description: "Recommended encrypted cloud storage and Linux VPS hosting for running Paperless-ngx and this bot, plus companion projects and ways to support development."
+---
+
 # Useful tools & discounts
 
 Tools and discounts that pair well with paperless-telegram-bot, for hosting Paperless-ngx and backing up its archive.

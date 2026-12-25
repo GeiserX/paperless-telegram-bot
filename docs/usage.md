@@ -1,3 +1,8 @@
+---
+title: "Upload, tag, search, download, and manage your inbox"
+description: "Upload files up to 20 MB, assign tags, correspondent, type, and owner, run full-text searches, download originals up to 50 MB, and review inbox items."
+---
+
 # Usage
 
 Open your bot in Telegram. Everything below happens in that one chat. `/start` answers with what to do: send a document or photo to upload it, send any text to search, and the list of commands.

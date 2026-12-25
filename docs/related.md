@@ -1,3 +1,8 @@
+---
+title: "Related Telegram bots and archiving tools by GeiserX"
+description: "Companion open-source Telegram bots and utilities from the same author, including Telegram-Archive, Soulseek music bot, Jellyfin channel sync, and MCP server."
+---
+
 # Related projects
 
 Other Telegram bots and tools from the same author.
