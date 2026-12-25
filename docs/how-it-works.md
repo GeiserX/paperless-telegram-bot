@@ -1,6 +1,6 @@
 ---
 title: "Code layout, async client, caching, and callback design"
-description: "Architecture overview covering the async python-telegram-bot and httpx stack, in-memory metadata caching, 64-byte callback prefixes, and duplicate detection."
+description: "Architecture of the bot: async python-telegram-bot and httpx, in-memory metadata caching, the 64-byte callback data limit, and duplicate detection."
 ---
 
 # How it works
