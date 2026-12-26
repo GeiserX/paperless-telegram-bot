@@ -129,7 +129,7 @@ Get the three values first: the bot token from [@BotFather](https://t.me/BotFath
 
 - It does not send a message when Paperless finishes a new document. That, thumbnails in result lists and creation-date editing are on the [roadmap](https://github.com/GeiserX/paperless-telegram-bot/blob/main/docs/ROADMAP.md).
 - It cannot take a file over 20 MB or send one back over 50 MB; those are Telegram's limits for bots, so larger files go through the Paperless web UI or its consume folder.
-- It changes a document's tags, correspondent, type and inbox state, nothing else: no title, date or content edits.
+- It changes a document's tags, correspondent, type, owner and inbox state, nothing else: no title, date or content edits.
 
 ## Privacy
 
